@@ -1,0 +1,56 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+      Cell Size: 1
+      Plane Cell Count: 20
+      Reference Frame: <Fixed Frame>
+    - Class: rviz_default_plugins/LaserScan
+      Name: LaserScan
+      Enabled: true
+      Style: Flat Squares
+      Size (m): 0.035
+      Color Transformer: FlatColor
+      Color: 110; 205; 250
+      Topic:
+        Value: /scan
+        Reliability Policy: Best Effort
+    - Class: rviz_default_plugins/Odometry
+      Name: Odometry
+      Enabled: true
+      Topic:
+        Value: /odom
+        Reliability Policy: Reliable
+      Keep: 200
+      Position Tolerance: 0.06
+      Angle Tolerance: 0.12
+      Shape:
+        M Color: 255; 175; 65
+        Shape: Arrow
+        Shaft Length: 0.09
+        Shaft Radius: 0.012
+        Head Length: 0.05
+        Head Radius: 0.027
+      Covariance:
+        Value: false
+  Global Options:
+    Background Color: 36; 36; 36
+    Fixed Frame: odom
+    Frame Rate: 30
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Name: TopDownOrtho
+      Scale: 55
+      Target Frame: <Fixed Frame>
+      X: 2
+      Y: 1

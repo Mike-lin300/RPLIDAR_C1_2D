@@ -1,0 +1,9 @@
+/.ros/
+/bags/
+/ros_ws/build/
+/ros_ws/install/
+/ros_ws/log/
+/ros_ws/.docker/
+/ros_ws/**/__pycache__/
+
+/tools/__pycache__/
